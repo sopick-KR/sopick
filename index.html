@@ -1,0 +1,120 @@
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sopick.kr</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #ffffff;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #444;
+    }
+    nav {
+      text-align: center;
+      margin-top: 1rem;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: #888;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    .hero {
+      padding: 4rem 1rem;
+      text-align: center;
+      background-color: #f1f1f1;
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: #666;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .product {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.25rem;
+    }
+    .product h3 {
+      font-size: 1.1rem;
+      margin: 0.5rem 0 0.2rem;
+    }
+    .product p {
+      font-size: 0.9rem;
+      color: #888;
+    }
+    footer {
+      background: #ffffff;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>sopick.kr</h1>
+    <nav>
+      <a href="#about">브랜드 소개</a>
+      <a href="#products">제품 보기</a>
+      <a href="#contact">문의하기</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="about">
+    <h2>당신의 감각을 위한 셀렉샵</h2>
+    <p>sopick.kr은 감각적인 셀렉션으로 당신의 일상을 특별하게 만들어주는 라이프스타일 쇼핑 브랜드입니다.</p>
+  </section>
+
+  <section class="products" id="products">
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="제품 이미지">
+      <h3>감성 키링</h3>
+      <p>당신의 스타일에 포인트를 더해주는 감성 아이템</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="제품 이미지">
+      <h3>스티커팩 세트</h3>
+      <p>꾸미기 좋아하는 당신을 위한 귀여운 스티커</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="제품 이미지">
+      <h3>폰케이스</h3>
+      <p>심플하고 감각적인 디자인으로 매일이 새로워져요</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    ⓒ 2025 sopick.kr | 인스타그램 DM으로 문의해주세요: @sopick.kr
+  </footer>
+</body>
+</html>
